@@ -19,7 +19,7 @@ function BookAppointment() {
 
   useEffect(() => {
     axios
-      .get("http://127.0.0.1:8000/api/doctors/")
+      .get(`${import.meta.env.VITE_API_BASE_URL}/api/doctors/`)
       .then((res) => setDoctors(res.data))
       .catch((err) => console.log(err));
   }, []);
@@ -36,7 +36,7 @@ function BookAppointment() {
 
     try {
       await axios.post(
-        "http://127.0.0.1:8000/api/appointments/",
+        `${import.meta.env.VITE_API_BASE_URL}/api/appointments/`,
         formData
       );
 
