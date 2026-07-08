@@ -1,0 +1,246 @@
+*{
+    box-sizing:border-box;
+}
+
+.appointment-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#e0f2fe,#ffffff);
+
+    padding:40px;
+}
+
+.appointment-card{
+
+    width:100%;
+
+    max-width:650px;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:22px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+.appointment-card h1{
+
+    color:#0f172a;
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:12px;
+}
+
+.appointment-card p{
+
+    text-align:center;
+
+    color:#64748b;
+
+    margin-bottom:35px;
+
+    line-height:1.7;
+}
+
+.appointment-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+.appointment-form input,
+.appointment-form textarea,
+.appointment-form select{
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    border:1px solid #cbd5e1;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+.appointment-form input:focus,
+.appointment-form textarea:focus,
+.appointment-form select:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 12px rgba(37,99,235,.25);
+}
+
+.appointment-form textarea{
+
+    resize:none;
+}
+
+.appointment-form button{
+
+    margin-top:15px;
+
+    border:none;
+
+    padding:18px;
+
+    border-radius:14px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.appointment-form button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+}
+
+.success-overlay{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.45);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+backdrop-filter:blur(6px);
+
+}
+
+.success-modal{
+
+background:white;
+
+width:90%;
+
+max-width:500px;
+
+padding:45px;
+
+border-radius:22px;
+
+text-align:center;
+
+animation:popup .35s ease;
+
+box-shadow:0 20px 45px rgba(0,0,0,.2);
+
+}
+
+.success-icon{
+
+font-size:70px;
+
+margin-bottom:20px;
+
+}
+
+.success-modal h2{
+
+color:#2563EB;
+
+margin-bottom:18px;
+
+}
+
+.success-modal p{
+
+color:#475569;
+
+line-height:1.8;
+
+margin-bottom:30px;
+
+}
+
+.success-modal button{
+
+background:#2563EB;
+
+color:white;
+
+border:none;
+
+padding:15px 40px;
+
+border-radius:10px;
+
+font-size:17px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.success-modal button:hover{
+
+background:#1D4ED8;
+
+}
+
+@keyframes popup{
+
+from{
+
+transform:scale(.7);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
